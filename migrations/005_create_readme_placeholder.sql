@@ -1,0 +1,2 @@
+-- This is a placeholder to maintain a consistent migrations sequence.
+-- No database changes in this script. The real migrations are in 001-004.
